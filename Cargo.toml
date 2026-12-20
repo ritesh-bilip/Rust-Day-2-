@@ -6,4 +6,12 @@ edition = "2024"
 name = "test"
 path = "src/test.rs"
 
+[[bin]]
+name="length"
+path="src/length_using_clone.rs"
+
+[[bin]]
+name="length_ref"
+path="src/length_passing_reference.rs"
+
 [dependencies]
